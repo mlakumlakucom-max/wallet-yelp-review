@@ -4,7 +4,7 @@ import { join } from "node:path";
 const line =
   "★☆☆☆☆ Emptied at 2 a.m. for a glow-in-the-dark toilet seat, billed $14/mo for a meditation app unopened since March, stuffed with lint and receipts — then he calls ME 'bad with money.'";
 
-if (!line.trim() || [...line].length > 199 || line.includes("\n")) {
+if (!line.trim() || [...line].length > 199 || line.includes("\n") || line.includes("\r") || line !== line.trim()) {
   throw new Error(`Invalid entry: ${[...line].length} characters`);
 }
 
